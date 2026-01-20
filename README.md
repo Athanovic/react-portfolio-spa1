@@ -1,16 +1,51 @@
-# React + Vite
+# React Portfolio SPA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Single Page Application (SPA) built with **React** and **Vite** to showcase a portfolio of projects. This SPA allows users to **view projects, add new projects dynamically, and search/filter projects**, all with a seamless, responsive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## **Live Demo**
 
-## React Compiler
+*(Optional: Add your GitHub Pages link if deployed)*  
+[https://Athanovic.github.io/react-portfolio-spa1](https://Athanovic.github.io/react-portfolio-spa1)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## **Features**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Landing Page**  
+  Displays a list of projects with title, description, and optional link.
+
+- **Add Project Form**  
+  Dynamically add new projects to the portfolio without refreshing the page.
+
+- **Search/Filter**  
+  Search projects by name in real-time.
+
+- **Responsive Design**  
+  Works on desktop, tablet, and mobile screens.
+
+- **React Components**  
+  - `App.jsx` – main app with state management  
+  - `Header.js` – landing page header  
+  - `ProjectList.js` – renders a list of project cards  
+  - `ProjectCard.js` – individual project card  
+  - `AddProjectForm.js` – form to add projects  
+  - `SearchBar.js` – search input for filtering  
+
+- **Testing**  
+  Uses **Jest** and **React Testing Library** for unit tests. Tests include:  
+  - Rendering of header  
+  - Adding new projects  
+  - Searching/filtering projects  
+  - Project card and link display  
+
+---
+
+## **Getting Started**
+
+### **1. Clone the repository**
+
+```bash
+git clone https://github.com/Athanovic/react-portfolio-spa1.git
+cd react-portfolio-spa1
